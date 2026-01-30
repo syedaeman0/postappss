@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Post App</title>
+</head>
+
+<body>
+  <div class="container">
+    <form id="signupform">
+      <fieldset class="fieldset">
+        <legend class="legend">SIGN UP</legend>
+        <label class="tittle" for="firstname">First Name:
+          <input class="field" type="text" name="firstname" id="firstname" placeholder="first name"></label><br><br>
+        <label class="tittle" for="lastname">Last Name:
+          <input class="field" type="text" name="lastname" id="lastname" placeholder="last name"
+            required=""></label><br><br>
+        <label class="tittle" for="email">Email:
+          <input class="field" type="email" name="email" id="email" placeholder="abc@gmail.com"
+            required=""></label><br><br>
+        <label class="tittle" for="Password">Password:
+          <input class="field" type="password" placeholder="password" required="">
+        </label><br><br>
+        <label class="tittle" for="Phone No">Phone No:
+          <input class="field" type="Phone no" placeholder="Phone No" required="">
+        </label><br><br>
+        <input class="form-check-input" type="checkbox" id="gridCheck" />
+        <label class="form-check-label" for="gridCheck">
+          Check me out
+        </label>
+        <center>
+          <button class="button btn bg-color text-white" onclick="signin()" type="button">Sign in</button><br><br>
+        </center>
+      </fieldset>
+    </form>
+  </div>
+
+  <div id="postapp" class="hidden">
+    <nav class="navbar bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img class="img" src="/images/logo2.png" alt="Logo"><span>Post App</span></a>
+      </div>
+    </nav>
+
+    <div class="row">
+      <div class="col-sm-6 mb-3 mb-sm-0">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">title:</h5>
+            <p class="card-text">
+            <div class="form-floating">
+              <textarea id="tittle" class="form-control" placeholder="Leave a comment here" id="floatingTextarea" ></textarea>
+              <label for="floatingTextarea"></label>
+            </div>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Description:</h5>
+            <p class="card-text">
+            <div class="form-floating">
+              <textarea id="description" class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+                style="height: 100px"></textarea>
+              <label for="floatingTextarea2"></label>
+            </div>
+            </p>
+            <div class="mt-3">
+              <button class="btn postBtn">Post</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="post" class="postcode"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
